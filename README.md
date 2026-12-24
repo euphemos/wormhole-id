@@ -56,7 +56,7 @@ Everything is stored in the `userdata` folder next to the program. Nothing is se
 - **Ashy in Space**, for the wormhole reference pictures from *A Modern Guide to Wormhole Identification* (2020), included with permission. Please ask Ashy in Space before using them elsewhere.
 - System, region and wormhole type data come from the EVE Online Static Data Export.
 
-If the tool helps you, ISK or PLEX to **Erutor** in game is welcome and never expected. The tool is the same either way.
+If the tool helps you, ISK to **Erutor** in game is welcome and never expected. The tool is the same either way.
 
 ## Notice
 
